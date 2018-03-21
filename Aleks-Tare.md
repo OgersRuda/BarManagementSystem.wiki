@@ -1,6 +1,6 @@
 # **Week1**
 During the initial proposing of subject I put forward the Secure Digi Locker Application alternative. The main idea was to build an advanced application in which the file storing makes it very efficient and reliable as we don’t have to carry each and every document with us every time. Legal document such as Passports, Birth Certificates etc. are very important and can be misused. We know that uploading it to any server is a risk-taking action as it can be hacked and keeping it in our phone is also dangerous. Therefore I gave the idea to develop a system that saves the uploaded document in an encrypted form and stores it in the Internal memory, to avoid any kind of hacking internal or external. The main advantage of this project would be that it asks for Secure Pin to access the file which we enter while registering ourselves. 
-~
+### ~ 
 I was also tasked with the role of the Editor in the team to collect, edit, format and assemble project reports at each step of developing this Management System.
 
 
