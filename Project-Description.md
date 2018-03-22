@@ -1,0 +1,3 @@
+# Project Description
+The **BarManagementSystem** Project aims to build up a software from scratch to ease the Management of a Bar/Coffee Shop Business through efficiently implementing an easy-to-use GUI with the following functionalities:
+Users/Admin will be able to login and each have their own session. Admin can add new user/new category. Waiter can sell items (decrease stock) and generate bills. Admin will be able to access selling reports between selected dates and the information of stock. He must also be able to add and remove items from it
