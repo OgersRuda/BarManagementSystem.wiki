@@ -1,7 +1,8 @@
 # **Week2**
-Getting familiar with the platform I read more about what is C#, .NET, CLR? Dealt with installing Visual Studio Community 2017 and setting up a basic console project
-Grasped the concepts of Namespaces, classes, functions and variables with types
-Tested Console text, colors & user input with if statements & while loops
+- Getting familiar with the platform I read more about what is C#, .NET, CLR? 
+- Dealt with installing Visual Studio Community 2017 and setting up a basic console project
+- Grasped the concepts of Namespaces, classes, functions and variables with types
+- Tested Console text, colors & user input with if statements & while loops
 
 
 # **Week1**
