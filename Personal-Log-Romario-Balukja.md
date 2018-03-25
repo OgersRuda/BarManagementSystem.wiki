@@ -1,6 +1,7 @@
 # **Week1**
 In the first week we had to hand in our ideas. My first thought was of a Bar Management System.
 The Bar Management System Project aims to build up a software from scratch to ease the Management of a Bar/Coffee Shop Business through efficiently implementing an easy-to-use GUI with the following functionalities: Users/Admin will be able to login and each have their own session. Admin can add new user/new category. Waiter can sell items (decrease stock) and generate bills. Admin will be able to access selling reports between selected dates and the information of stock. He must also be able to add and remove items from it.
+
 ~
 Later on we exchanged contacts, joined Github and decided where and how many times to meet.
 
