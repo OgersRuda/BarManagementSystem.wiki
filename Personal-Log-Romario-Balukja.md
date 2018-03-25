@@ -1,7 +1,10 @@
 # **Week2**
 ~As a group we decided to work with Visual Studio
+
 ~So we got introduced to C#, .Net, Windows Forms
+
 ~Watching the tutorials was our first duty as we have to go fast
+
 ~Also we started thinking on the design and how the architecture of the database would be.
 
 
