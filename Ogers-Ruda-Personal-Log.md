@@ -5,3 +5,9 @@
 * Opened an online google docs so that everyone can interact there with their ideas
 * Decided to meet at least once or twice a week
 * Decided that our topic would be a bar management system
+
+**Week 2**
+* Decided that the platform we will work with will be C#.
+* Therefore everyone of us got to know with C#,.NET, CLR?
+* Create a login program sample so we could learn the basics of visual studio together with its database
+* Worked on classes and other stuff related to C#
