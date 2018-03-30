@@ -1,3 +1,9 @@
+# **Week3**
+- Implemented a simple GUI with login credentials and MySQL connection
+- Devised the first ideas of the main window design
+- Proposed multiple Requirements for the first draft of the application specifications  
+
+
 # **Week2**
 - Getting familiar with the platform I read more about what is C#, .NET, CLR? 
 - Dealt with installing Visual Studio Community 2017 and setting up a basic console project
