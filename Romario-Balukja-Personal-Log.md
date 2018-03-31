@@ -1,4 +1,11 @@
 # **Week2**
+~I was assigned with completing the first draft for user requirements
+
+~Continuously watching tutorials for Visual Studio and C# language
+
+~Practicing on the login page
+
+# **Week2**
 ~As a group we decided to work with Visual Studio
 
 ~So we got introduced to C#, .Net, Windows Forms
