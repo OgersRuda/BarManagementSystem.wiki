@@ -1,7 +1,8 @@
 # **Week3**
 - Implemented a simple GUI with login credentials and MySQL connection
 - Devised the first ideas of the main window design
-- Proposed multiple Requirements for the first draft of the application specifications  
+- Proposed multiple Requirements for the application
+- Helped editing and formatting the first draft of the app specifications  
 
 
 # **Week2**
