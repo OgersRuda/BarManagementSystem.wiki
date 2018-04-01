@@ -2,7 +2,7 @@
 - Implemented a simple GUI with login credentials and MySQL connection
 - Devised the first ideas of the main window design
 - Proposed multiple Requirements for the application
-- Helped editing and formatting the first draft of the app specifications  
+- Helped editing and formatting the first draft of the requirements specifications  
 
 
 # **Week2**
