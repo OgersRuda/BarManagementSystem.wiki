@@ -1,4 +1,9 @@
 # **Week3**
+* Implemented a simple GUI with login credentials and MySQL connection
+* Worked with the first draft of the requirements specifications
+* Discussed about some Requirements for the application
+* Getting more and more familiar with the C# language and visual studio
+* Kept in touch with other members for every issue we would have
 
 # **Week2**
 * Decided that the platform we will work with will be C#.
