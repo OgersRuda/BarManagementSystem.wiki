@@ -1,3 +1,7 @@
+# **Week-3**
+* Implemented a simple GUI with login credentials and MySQL connection
+* Practicing on the login page
+
 # **Week-2**
 * Saw some projects using java language.
 * Getting familiar with the platform I read more about what is C#, .NET, CLR?
