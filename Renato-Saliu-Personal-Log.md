@@ -1,6 +1,8 @@
 # **Week-2**
 * Saw some projects using java language.
-
+* Getting familiar with the platform I read more about what is C#, .NET, CLR?
+* Dealt with installing Visual Studio Community 2017 and setting up a basic console project
+* Grasped the concepts of Namespaces, classes, functions and variables with types
 # **Week-1**
 During this week , we discussed about the topic of our project. Each of us gave his own opinion about one specific topic. My idea was about Online Crime Report. The aim of this project would be to develop an online crime
 report and managing system which is easily accessible to the public, the police department and
