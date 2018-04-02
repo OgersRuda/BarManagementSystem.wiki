@@ -1,4 +1,4 @@
-* # **Week 3**
+# **Week 3**
 * Implemented a simple GUI with login credentials and MySQL connection
 * Worked with the first draft of the requirements specifications
 * Discussed about some Requirements for the application
