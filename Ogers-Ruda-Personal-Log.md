@@ -1,11 +1,11 @@
-# **Week3**
+* # **Week 3**
 * Implemented a simple GUI with login credentials and MySQL connection
 * Worked with the first draft of the requirements specifications
 * Discussed about some Requirements for the application
 * Getting more and more familiar with the C# language and visual studio
 * Kept in touch with other members for every issue we would have
 
-# **Week2**
+# **Week 2**
 * Decided that the platform we will work with will be C#.
 * Therefore everyone of us got to know with C#,.NET, CLR?
 * Create a login program sample so we could learn the basics of visual studio together with its database
