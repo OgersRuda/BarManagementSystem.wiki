@@ -1,3 +1,7 @@
+# **Week4**
+- After researching about User Experience Design this week I submitted an initial design sketch for the GUI to the team leader.
+
+
 # **Week3**
 - Implemented a simple GUI with login credentials and MySQL connection
 - Devised the first ideas of the main window design
