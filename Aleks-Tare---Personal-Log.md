@@ -1,5 +1,5 @@
 # **Week4**
-- After researching about User Experience Design this week I added several User Scenarios and Use Cases for the application's Requirements Specification such as Login/Logout functionalities, admin's ability to CRUD users and the ordering system basics along with two initial error exceptions 
+- After researching about User Experience Design this week I added several User Scenarios and Use Cases for the application's Requirements Specification such as Login/Logout functionalities, admin's ability to CRUD users and the ordering system basics
 
 
 # **Week3**
