@@ -1,5 +1,5 @@
 # **Week4**
-- After researching about User Experience Design this week I submitted an initial design sketch for the GUI to the team leader.
+- After researching about User Experience Design this week I added several User Scenarios and Use Cases for the application
 
 
 # **Week3**
