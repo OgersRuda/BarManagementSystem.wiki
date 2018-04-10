@@ -1,3 +1,8 @@
+# **Week 4**
+* Aleks and Renato added several User Scenarios and Use Cases for the application's Requirements Specification such as Login/Logout functionalities, admin's ability to CRUD users and the ordering system basics
+* Romario and me built the login panel and the database connection for each of the user types. We also designed some sketches for our project but yet we are unsure if we will use those sketches because someone may come with a better idea.
+
+
 # **Week 3**
 * Implemented a simple GUI with login credentials and MySQL connection
 * Worked with the first draft of the requirements specifications
