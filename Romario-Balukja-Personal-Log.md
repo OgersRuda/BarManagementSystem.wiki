@@ -1,6 +1,8 @@
 # **Week4**
 -Together with Ogers we build the first draft for the GUI and made the connection with the database. I also worked on soke aspects of the user scenarios.
 
+-I helped building some sketches for the gui.
+
 # **Week3**
 ~I was assigned with completing the first draft for user requirements
 
