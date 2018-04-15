@@ -1,3 +1,6 @@
+# **Week5**
+- Submitted a Use Case Diagram(PNG) to the User Scenarios Draft which describes the basic functionalities of the system when accessed by the main actors(Employee and Administrator). The Diagram was made with [Creately](https://creately.com).
+
 # **Week4**
 - After researching about User Experience Design this week I added several User Scenarios and Use Cases for the application's Requirements Specification such as Login/Logout functionalities, admin's ability to CRUD users and the ordering system basics
 
