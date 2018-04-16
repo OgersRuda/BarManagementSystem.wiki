@@ -1,3 +1,10 @@
+# **Week5**
+~Submitted a Use Case Diagram(PNG) to the User Scenarios Draft which describes the basic functionalities of the system when accessed by the main actors(Employee and Administrator).
+
+~Continued together with Ogers developing our GUI for Waiter_Home
+
+~Started putting the buttons and adding functionalities to them like : Orders, Daily Orders, Income etc.
+
 # **Week4**
 -Together with Ogers we build the first draft for the GUI and made the connection with the database. I also worked on soke aspects of the user scenarios.
 
