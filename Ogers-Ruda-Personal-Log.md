@@ -1,3 +1,8 @@
+# **Week 5**
+* Aleks and Renato worked on Use Case Diagram accessed by the main actors (Employee and Administrator) and also checked where me and Romario were with the GUI work by giving also suggestions on what to do further.
+* Romario and me continued with the GUI this time we continued with the admin Panel. It took us some time to learn the Visuals Studios database on the Server Explorer. In the same time we were checking Aleks and Renato's work by also giving suggestions and reviews to what they had done
+
+
 # **Week 4**
 * Aleks and Renato added several User Scenarios and Use Cases for the application's Requirements Specification such as Login/Logout functionalities, admin's ability to CRUD users and the ordering system basics
 * Romario and me built the login panel and the database connection for each of the user types. We also designed some sketches for our project but yet we are unsure if we will use those sketches because someone may come with a better idea.
