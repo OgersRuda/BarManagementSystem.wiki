@@ -1,5 +1,5 @@
 # **Week-5**
-This week Aleks and I worked on Use Case Diagram accessed by the main actors (Employee and Administrator) and also checked where me and Romario were with the GUI work by giving also suggestions on what to do further.
+This week Aleks and I worked on Use Case Diagram accessed by the main actors (Employee and Administrator) and also checked where Ogers and Romario were with the GUI work by giving also suggestions on what to do further.
 
 # **Week-4**
 This week we added several User Scenarios and Use Cases for the application's Requirements Specification such as Login/Logout functionalities, admin's ability to CRUD users and the ordering system basics
