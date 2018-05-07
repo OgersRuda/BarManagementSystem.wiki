@@ -1,6 +1,7 @@
 # **Week6**
 - Worked on Activity Diagrams, specifically for a User Management View, Products Management View and the Sale Activity Diagram. 
 - Added three State Diagrams for the Tabs,Products and User updating in the system.
+For all these diagrams I used [draw.io](https://www.draw.io/) and added a sample of the xml saved version of each in the designated XML Repository.
 
 # **Week5**
 - Submitted a Use Case Diagram(PNG) to the User Scenarios Draft which describes the basic functionalities of the system when accessed by the main actors(Employee and Administrator). The Diagram was made with [Creately](https://creately.com).
