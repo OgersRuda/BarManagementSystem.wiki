@@ -1,3 +1,7 @@
+# **Week6**
+- Worked on Activity Diagrams, specifically for a User Management View, Products Management View and the Sale Activity Diagram. 
+- Added three State Diagrams for the Tabs,Products and User updating in the system.
+
 # **Week5**
 - Submitted a Use Case Diagram(PNG) to the User Scenarios Draft which describes the basic functionalities of the system when accessed by the main actors(Employee and Administrator). The Diagram was made with [Creately](https://creately.com).
 
