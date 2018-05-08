@@ -1,3 +1,10 @@
+# **Week6**
+~All of us Worked on Activity Diagrams and State Diagrams and.saved them as png image and xml
+
+~Continued with the coding of the software using Visual Studio and C#
+
+~Did some review of he work that we had done till now and made some small changes of them
+
 # **Week5**
 ~Submitted a Use Case Diagram(PNG) to the User Scenarios Draft which describes the basic functionalities of the system when accessed by the main actors(Employee and Administrator).
 
