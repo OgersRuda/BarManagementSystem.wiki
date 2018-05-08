@@ -1,3 +1,8 @@
+# **Week 6**
+*All of us Worked on Activity Diagrams and State Diagrams and.saved them as png image and xml 
+*Continued with the coding of the software using Visual Studio and C#
+*Did some review of he work that we had done till now and made some small changes of them 
+
 # **Week 5**
 * Aleks and Renato worked on Use Case Diagram accessed by the main actors (Employee and Administrator) and also checked where me and Romario were with the GUI work by giving also suggestions on what to do further.
 * Romario and me continued with the GUI this time we continued with the admin Panel. It took us some time to learn the Visuals Studios database on the Server Explorer. In the same time we were checking Aleks and Renato's work by also giving suggestions and reviews to what they had done
