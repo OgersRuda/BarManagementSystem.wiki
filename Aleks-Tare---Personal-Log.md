@@ -1,3 +1,7 @@
+# **Week7**
+- Worked on Class Diagrams, conceptualizing the basic methods and functionalities of each class representative in the system. 
+- Worked on Data Flow Diagrams, and Component Diagrams, to facilitate the representation of the flow of data within the system.
+- _For all these diagrams I used [draw.io](https://www.draw.io/) and added a sample of the xml saved version of each in the designated XML Repository._
 # **Week6**
 - Worked on Activity Diagrams, specifically for a User Management View, Products Management View and the Sale Activity Diagram. 
 - Added three State Diagrams for the Tabs,Products and User updating in the system.
