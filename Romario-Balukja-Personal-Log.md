@@ -1,3 +1,7 @@
+# **Week 7**
+* Continued with the coding of the software using Visual Studio and C#
+* Decided what our next forms would look like
+
 # **Week6**
 ~All of us Worked on Activity Diagrams and State Diagrams and.saved them as png image and xml
 
