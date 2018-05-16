@@ -1,3 +1,8 @@
+# **Week 7**
+* We worked on Diagrams such as Class Diagram, ER Diagram, Sequence Diagram, Component Diagram, Object Diagram etc.
+* Meanwhile we were also doing the coding part of the software
+* Had a talk with the group members about our future progress
+
 # **Week 6**
 * All of us Worked on Activity Diagrams and State Diagrams and.saved them as png image and xml 
 * Continued with the coding of the software using Visual Studio and C#
