@@ -1,6 +1,7 @@
 # **Week8**
 - I updated the Activity Diagrams adding functionalities for the Supplier 
 - I also updated the Use Case Diagram with the above functionalities and added the PNG and XML to this repo.
+- Added Data Flow Diagram for the Supplier interactions with the Database
 - _For all these diagrams I used [draw.io](https://www.draw.io/) and added a sample of the xml saved version of each in the designated XML Repository._
 # **Week7**
 - Worked on Class Diagrams, conceptualizing the basic methods and functionalities of each class representative in the system. 
