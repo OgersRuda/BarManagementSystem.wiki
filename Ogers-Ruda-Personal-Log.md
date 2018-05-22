@@ -1,3 +1,9 @@
+# **Week 8**
+* Fixed the diagrams that the professor told us and also added some other diagrams for other specific actions
+* Went through the coding part. Finished with the part of the waiter view where he can process the sale
+* Working with the other part of the code which has to do with the part of product,waiter,category etc. CRUD 
+* Made some minor fixes of the database.
+
 # **Week 7**
 * We worked on Diagrams such as Class Diagram, ER Diagram, Sequence Diagram, Component Diagram, Object Diagram etc.
 * Meanwhile we were also doing the coding part of the software
