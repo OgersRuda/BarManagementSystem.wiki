@@ -1,3 +1,9 @@
+# **Week 9**
+* Reviewed the documentation together with the requirements and diagrams
+* Changed some little things that we saw reasonable to change on the documentation
+* Continued with the coding part the relation between databases their interaction with the user and so.
+
+
 # **Week 8**
 * Fixed the diagrams that the professor told us and also added some other diagrams for other specific actions
 * Went through the coding part. Finished with the part of the waiter view where he can process the sale
