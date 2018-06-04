@@ -1,3 +1,8 @@
+# **Week 10**
+* Had an overall review of the all the documentation and the software
+* Made the last changes on the documentation and also provided the screenshots of the software on it
+* Finished the coding part for the software
+
 # **Week 9**
 * Reviewed the documentation together with the requirements and diagrams
 * Changed some little things that we saw reasonable to change on the documentation
