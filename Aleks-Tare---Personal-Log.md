@@ -1,3 +1,11 @@
+# **Week 10**
+* Made some final sketches for the documentation of the project
+* Finalized the sequence diagrams adding functionalities of the supplier too
+* Dealt with the finalization and formatting of the final draft of the Project Documentation
+# **Week 9**
+* Improved the Activity Diagrams adding some special functions for the Supplier
+* Added some State Diagrams
+* Updated the Requirements Documentation
 # **Week8**
 - I updated the Activity Diagrams adding functionalities for the Supplier 
 - I also updated the Use Case Diagram with the above functionalities and added the PNG and XML to this repo.
