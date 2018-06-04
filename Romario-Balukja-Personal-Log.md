@@ -1,9 +1,23 @@
+# **Week 10**
+-Gant Chart.
+
+-Finished the manager code.
+
+-Reviewed the appendix part.
+
+# **Week 9**
+-Reviewed the diagrams and realized what was left to add.
+
+-Finished with the manager database.
+
+-Finishing other form left in the project.
+
 # **Week 8**
 -Finishing the manager form of the code.
 
 -Working on the database to connect the forms together.
 
--Trying to add the functionalities of the diagrams that the proffessor criticized us about.
+-Trying to add the functionalities of the diagrams that the professor criticized us about.
 
 # **Week 7**
 * Continued with the coding of the software using Visual Studio and C#
